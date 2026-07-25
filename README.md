@@ -1,24 +1,24 @@
 <h1 align="center">Hi there, I'm Pranjal Mall! 👋</h1>
 <h3 align="center">Full Stack Developer | MERN Stack | Open Source Contributor</h3>
 
-<p align="center">
+<div align="center">
   <a href="https://linkedin.com/in/impranjalmall" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
   <a href="https://instagram.com/pranjal.mall" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white" alt="Instagram">
   </a>
-</p>
+</div>
 
 ---
 
 ## 💫 About Me
 
-- 🎓 **B.Tech IT** @ MMMUT (2023–2027)
-- 🌱 Currently exploring **Scalable Web Apps** & **System Design**
-- ⚡ Strong in **DSA, Problem Solving & Competitive Programming**
-- 💻 Building responsive and dynamic applications using the **MERN Stack**
-- 🤝 Always open to collaborating on open-source projects!
+* 🎓 **B.Tech IT** @ MMMUT (2023–2027)
+* 🌱 Currently exploring **Scalable Web Apps** & **System Design**
+* ⚡ Strong in **DSA, Problem Solving & Competitive Programming**
+* 💻 Building responsive and dynamic applications using the **MERN Stack**
+* 🤝 Always open to collaborating on open-source projects!
 
 ---
 
@@ -42,30 +42,30 @@
 ---
 
 ## 🏆 GitHub Trophies
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=pranjalkumarmall9935-ai&theme=shadow_blue&no-frame=false&no-bg=true&margin-w=4" alt="Trophies" />
-</p>
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=pranjalkumarmall9935-ai&theme=transparent&no-frame=false&no-bg=true&margin-w=4" alt="Trophies" />
+</div>
 
 ## 📊 GitHub Stats & Streaks
 
-<p align="center">
+<div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=pranjalkumarmall9935-ai&theme=shadow_blue&hide_border=true&include_all_commits=false&count_private=false" width="48%" />
   <img src="https://nirzak-streak-stats.vercel.app/?user=pranjalkumarmall9935-ai&theme=shadow_blue&hide_border=true" width="48%" />
-</p>
-
-<p align="center">
+</div>
+<br>
+<div align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pranjalkumarmall9935-ai&theme=shadow_blue&hide_border=true&include_all_commits=false&count_private=false&layout=compact" width="48%" />
   <img src="https://github-contributor-stats.vercel.app/api?username=pranjalkumarmall9935-ai&limit=5&theme=dark&combine_all_yearly_contributions=true" width="48%" />
-</p>
+</div>
 
 ## ✍️ Random Dev Quote
-<p align="center">
+<div align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=shadow_blue" alt="Dev Quote" />
-</p>
+</div>
 
 ---
 
-<p align="center">
-  <b>Profile Views</b><br>
+<div align="center">
+  <b>Profile Views</b><br><br>
   <a href="https://visitcount.itsvg.in"><img src="https://visitcount.itsvg.in/api?id=pranjalkumarmall9935-ai&icon=0&color=0" alt="Views"></a>
-</p>
+</div>
